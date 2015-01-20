@@ -13,7 +13,7 @@
 . /etc/rc.subr
 
 name=comicstreamer
-rcvar=`\set_rcvar`\
+rcvar=\`set_rcvar\`
 command=/opt/comicstreamer
 command_interpreter=/usr/local/bin/python
 start_cmd="/usr/sbin/daemon $command"
