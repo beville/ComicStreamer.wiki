@@ -8,24 +8,8 @@
 
 # rc.d script for FreeBSD (/etc/rc.d/comicstreamer)
 
-> \#!/bin/sh
->
-> . /etc/rc.subr
->
-> name=comicstreamer
->
-> rcvar=\`set_rcvar\`
-
-> command=/opt/comicstreamer
-
-> command_interpreter=/usr/local/bin/python
-
-> start_cmd="/usr/sbin/daemon $command"
->
-> load_rc_config $name
-
-> run_rc_command "$1"
+An example rc.d script to use ComicStreamer as a service can be found [here](http://pastebin.com/02RW20Gq).
 
 Don't forget to add the following to rc.conf
 
-> comicstreamer_enable="YES"
+`comicstreamer_enable="YES"`
