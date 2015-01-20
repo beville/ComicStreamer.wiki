@@ -6,6 +6,8 @@
 * graphics/webp
 * dns/py-bonjour (Optional)
 
+Use pip install for all the other requirements from the Readme.
+
 # rc.d script for FreeBSD (/etc/rc.d/comicstreamer)
 
 An example rc.d script to use ComicStreamer as a service can be found [here](http://pastebin.com/02RW20Gq).
