@@ -16,10 +16,10 @@
 > rcvar=\`set_rcvar\`
 > command=/opt/comicstreamer
 > command_interpreter=/usr/local/bin/python
-> start_cmd="/usr/sbin/daemon $command"
+> start_cmd="/usr/sbin/daemon \$command"
 
-> load_rc_config $name
-> run_rc_command ""
+> load_rc_config \$name
+> run_rc_command "\$1"
 
 Don't forget to add the following to rc.conf
 
